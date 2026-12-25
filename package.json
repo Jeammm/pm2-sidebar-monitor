@@ -135,12 +135,12 @@
     "package": "vsce package --allow-missing-repository"
   },
   "dependencies": {
-    "pm2": "^7.0.0"
+    "pm2": "^7.1.4"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
     "@types/vscode": "^1.85.0",
-    "@vscode/vsce": "^3.2.1",
+    "@vscode/vsce": "^4.1.1",
     "typescript": "^5.7.2"
   }
 }
